@@ -32,11 +32,29 @@
 
 ## Stažení
 
-Balíčky jsou na stránce [Releases](../../releases): `RaceEngineer-win-x64.zip` (Windows) a `RaceEngineer-linux-x64.zip` (Linux / Steam Deck, po rozbalení jednou spusťte `chmod +x RaceEngineer`). Rozbalte **celou složku** a spusťte `RaceEngineer`. Ke každému balíčku je soubor `.sha256` pro ověření. Zdrojový kód není veřejný.
+Balíčky jsou na stránce [Releases](../../releases): `RaceEngineer-win-x64.zip` (Windows), `RaceEngineer-linux-x64.zip` (Linux / Steam Deck) a `RaceEngineer-osx-arm64.zip` / `RaceEngineer-osx-x64.zip` (macOS, viz níže). Na Windows a Linuxu rozbalte **celou složku** a spusťte `RaceEngineer`. Ke každému balíčku je soubor `.sha256` pro ověření. Zdrojový kód není veřejný.
+
+### macOS
+
+Instalovat jde dvěma způsoby, vyberte si. Aplikace není podepsaná vývojářským certifikátem Applu.
+
+**A. Terminál (jeden příkaz, bez varování).** Otevřete Terminál, vložte a potvrďte Enterem. Stáhne verzi pro váš Mac, ověří ji a nainstaluje do Aplikací:
+
+```bash
+curl -fsSL https://github.com/AlchKosac/RaceEngineer/releases/latest/download/install-macos.sh | bash
+```
+
+**B. Bez Terminálu.**
+
+1. Stáhněte `RaceEngineer-osx-arm64.zip` (Apple Silicon) nebo `RaceEngineer-osx-x64.zip` (Intel) a rozbalte.
+2. Přetáhněte `RaceEngineer.app` do **Aplikací** a otevřete. macOS to odmítne: klikněte na **Hotovo**, ne na Přesunout do koše.
+3. Otevřete **Nastavení systému → Soukromí a zabezpečení**, sjeďte úplně dolů (část **Zabezpečení**), klikněte na **Přesto otevřít** a potvrďte heslem nebo Touch ID.
+
+U obou způsobů klikněte na **Povolit** u dotazu na příchozí síťová připojení (hra posílá telemetrii po síti). Automatické aktualizace na macOS zatím nefungují; novou verzi nainstalujte stejným postupem.
 
 ## Nastavení hry (F1 25)
 
-F1 25: ve hře Nastavení → Telemetrie → UDP telemetrie zapnout, IP `127.0.0.1`, port `20777`, 20 Hz.
+F1 25: ve hře Nastavení → Telemetrie → UDP telemetrie zapnout, IP `127.0.0.1`, port `20777`, formát UDP `2026`, 20 Hz. Běží-li hra na jiném zařízení, zadejte síťovou adresu počítače s RaceEngineerem.
 
 ## Jazyk a aktualizace
 
