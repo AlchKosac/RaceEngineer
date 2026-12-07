@@ -50,7 +50,7 @@ curl -fsSL https://github.com/AlchKosac/RaceEngineer/releases/latest/download/in
 2. Drag `RaceEngineer.app` into **Applications** and open it. macOS refuses: click **Done**, not Move to Trash.
 3. Open **System Settings → Privacy & Security**, scroll to the very bottom (section **Security**), click **Open Anyway** and confirm with your password or Touch ID.
 
-Either way, click **Allow** when asked about incoming network connections (the game sends telemetry over the network). Automatic updates do not work on macOS yet; install a new version the same way.
+Either way, click **Allow** when asked about incoming network connections (the game sends telemetry over the network). Since version 0.11.2 the app updates itself on macOS (*Help → Check for updates*) when it runs from Applications; older versions have to be installed again the same way.
 
 ## Game setup (F1 25)
 
