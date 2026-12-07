@@ -32,11 +32,29 @@
 
 ## Download
 
-Packages are published on the [Releases](../../releases) page: `RaceEngineer-win-x64.zip` (Windows) and `RaceEngineer-linux-x64.zip` (Linux / Steam Deck, run `chmod +x RaceEngineer` once after unpacking). Unpack the **whole folder** and start `RaceEngineer`. Each package has a `.sha256` file for verification. The source code is not public.
+Packages are published on the [Releases](../../releases) page: `RaceEngineer-win-x64.zip` (Windows), `RaceEngineer-linux-x64.zip` (Linux / Steam Deck) and `RaceEngineer-osx-arm64.zip` / `RaceEngineer-osx-x64.zip` (macOS, see below). On Windows and Linux unpack the **whole folder** and start `RaceEngineer`. Each package has a `.sha256` file for verification. The source code is not public.
+
+### macOS
+
+Two ways to install, pick the one you like. The app is not signed with an Apple developer certificate.
+
+**A. Terminal (one command, no warnings).** Open Terminal, paste and press Enter. It downloads the version for your Mac, checks it and installs it into Applications:
+
+```bash
+curl -fsSL https://github.com/AlchKosac/RaceEngineer/releases/latest/download/install-macos.sh | bash
+```
+
+**B. Without Terminal.**
+
+1. Download `RaceEngineer-osx-arm64.zip` (Apple Silicon) or `RaceEngineer-osx-x64.zip` (Intel) and unpack it.
+2. Drag `RaceEngineer.app` into **Applications** and open it. macOS refuses: click **Done**, not Move to Trash.
+3. Open **System Settings → Privacy & Security**, scroll to the very bottom (section **Security**), click **Open Anyway** and confirm with your password or Touch ID.
+
+Either way, click **Allow** when asked about incoming network connections (the game sends telemetry over the network). Automatic updates do not work on macOS yet; install a new version the same way.
 
 ## Game setup (F1 25)
 
-F1 25: in the game Settings → Telemetry → UDP Telemetry on, IP `127.0.0.1`, port `20777`, 20 Hz.
+F1 25: in the game Settings → Telemetry → UDP Telemetry on, IP `127.0.0.1`, port `20777`, UDP format `2026`, 20 Hz. If the game runs on another device, use the network address of the computer running RaceEngineer.
 
 ## Language and updates
 
