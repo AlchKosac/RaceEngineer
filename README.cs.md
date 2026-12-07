@@ -50,7 +50,7 @@ curl -fsSL https://github.com/AlchKosac/RaceEngineer/releases/latest/download/in
 2. Přetáhněte `RaceEngineer.app` do **Aplikací** a otevřete. macOS to odmítne: klikněte na **Hotovo**, ne na Přesunout do koše.
 3. Otevřete **Nastavení systému → Soukromí a zabezpečení**, sjeďte úplně dolů (část **Zabezpečení**), klikněte na **Přesto otevřít** a potvrďte heslem nebo Touch ID.
 
-U obou způsobů klikněte na **Povolit** u dotazu na příchozí síťová připojení (hra posílá telemetrii po síti). Automatické aktualizace na macOS zatím nefungují; novou verzi nainstalujte stejným postupem.
+U obou způsobů klikněte na **Povolit** u dotazu na příchozí síťová připojení (hra posílá telemetrii po síti). Od verze 0.11.2 se aplikace na macOS aktualizuje sama (*Nápověda → Zkontrolovat aktualizace*), pokud běží ze složky Aplikace; starší verze je potřeba nainstalovat znovu stejným postupem.
 
 ## Nastavení hry (F1 25)
 
