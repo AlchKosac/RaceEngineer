@@ -4,14 +4,22 @@
 
 **English** · [Čeština](README.cs.md)
 
-**RaceEngineer** is a desktop application (Windows, macOS and Linux / Steam Deck) that records and analyses racing telemetry from several games.
+**RaceEngineer** is a desktop application (Windows, macOS and Linux / Steam Deck) that records telemetry from racing games and shows you where you lose time and what to do about it.
 
-- records telemetry into SQLite
-- home page with the circuits of the game: map, named turns, lap record and your own sessions
-- lap analysis: channel charts, track map, lap comparison, sectors, positions, car setup, tyres
-- race strategy planner (pit window, safety car, penalties)
-- live dashboard: rider cards, race order with gaps and tyres, track map with yellow/red flags and numbered turns, crash and incident alerts
+<p align="center"><img src="assets/screenshots/corner-animation.webp" alt="A corner replayed in 3D: your car against the reference, with advice" width="800"></p>
+
+## What it does
+
+- **Corner by corner** – pick a corner and see how you drove it against a faster lap: where to brake, how much speed to carry, when to get back on the throttle, and how much time each mistake costs. The corner can be replayed in 3D with both cars.
+- **3D track maps** – surface, kerbs, elevation, landscape by country, floodlights at night, your line and the optimal line
+- **Lap analysis** – channel charts, comparison of several laps, sectors, car setup, tyres
+- **Race progress** – positions of all cars lap by lap with pit stops, penalties, collisions and safety cars
+- **Live dashboard** – racer cards, race order with gaps and tyres, track map with flags, crash and incident alerts
+- **Race strategy planner** – pit window, safety car, penalties
+- **Racer cards** – statistics and personal bests for everyone who drives on your device
 - English (default) and Czech interface; the application updates itself from the releases here
+
+Everything is stored on your computer in an SQLite database.
 
 ## Supported games
 
@@ -24,6 +32,18 @@
 | **RaceRoom Racing Experience** | shared memory (Windows, game on the same PC) |
 
 ## Screenshots
+
+**Lap analysis** – two laps compared, with a written review of where the time went.
+
+<p align="center"><img src="assets/screenshots/analysis-lap.png" alt="Lap analysis with a 3D map, charts and a review" width="100%"></p>
+
+**3D track maps** – Abu Dhabi by day and Las Vegas at night.
+
+<p align="center"><img src="assets/screenshots/map-3d-day.jpg" alt="3D map of Abu Dhabi" width="49%"> <img src="assets/screenshots/map-3d-night.jpg" alt="3D map of Las Vegas at night" width="49%"></p>
+
+**Race progress** – every position change, pit stop, collision and safety car.
+
+<p align="center"><img src="assets/screenshots/analysis-race.png" alt="Race progress chart with events" width="100%"></p>
 
 **Live dashboard** – every module can be moved by dragging its header.
 

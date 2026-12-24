@@ -4,14 +4,22 @@
 
 [English](README.md) · **Čeština**
 
-**RaceEngineer** je desktopová aplikace (Windows, macOS a Linux / Steam Deck) pro záznam a analýzu závodní telemetrie z více her.
+**RaceEngineer** je desktopová aplikace (Windows, macOS a Linux / Steam Deck), která zaznamenává telemetrii ze závodních her a ukáže vám, kde ztrácíte čas a co s tím.
 
-- záznam telemetrie do SQLite
-- úvodní stránka s okruhy ze hry: mapa, pojmenované zatáčky, rekord kola a vaše sessiony
-- analýza kol: grafy kanálů, mapa trati, porovnání kol, sektory, pozice, nastavení vozu, pneumatiky
-- plánovač závodní strategie (okno boxové zastávky, safety car, penalizace)
-- živý přehled: karty jezdců, pořadí v závodě s rozestupy a pneumatikami, mapa trati se žlutými/červenými vlajkami a očíslovanými zatáčkami, upozornění na havárie a incidenty
+<p align="center"><img src="assets/screenshots/corner-animation.webp" alt="Zatáčka přehraná ve 3D: vaše auto proti referenčnímu, s radou" width="800"></p>
+
+## Co umí
+
+- **Zatáčka po zatáčce** – vyberte zatáčku a uvidíte, jak jste ji projeli proti rychlejšímu kolu: kde brzdit, kolik rychlosti udržet, kdy zpátky na plyn a kolik času která chyba stojí. Průjezd si můžete přehrát ve 3D s oběma auty.
+- **3D mapy tratí** – povrch, obrubníky, převýšení, krajina podle země, v noci osvětlení, vaše stopa a optimální stopa
+- **Analýza kol** – grafy kanálů, porovnání více kol, sektory, nastavení vozu, pneumatiky
+- **Průběh závodu** – pozice všech aut kolo po kole se zastávkami v boxech, penalizacemi, kolizemi a safety carem
+- **Živý přehled** – karty jezdců, pořadí v závodě s rozestupy a pneumatikami, mapa trati s vlajkami, upozornění na havárie a incidenty
+- **Plánovač závodní strategie** – okno pro zastávku, safety car, penalizace
+- **Karty závodníků** – statistiky a osobní rekordy pro každého, kdo u vás jezdí
 - rozhraní v angličtině (výchozí) a češtině; aplikace se sama aktualizuje z tady vydaných verzí
+
+Všechno se ukládá u vás v počítači do databáze SQLite.
 
 ## Podporované hry
 
@@ -24,6 +32,20 @@
 | **RaceRoom Racing Experience** | sdílená paměť (Windows, hra na stejném PC) |
 
 ## Snímky
+
+Snímky jsou v angličtině, celé rozhraní je i česky.
+
+**Analýza kola** – porovnání dvou kol a slovní rozbor, kde se ztratil čas.
+
+<p align="center"><img src="assets/screenshots/analysis-lap.png" alt="Analýza kola s 3D mapou, grafy a rozborem" width="100%"></p>
+
+**3D mapy tratí** – Abú Zabí ve dne a Las Vegas v noci.
+
+<p align="center"><img src="assets/screenshots/map-3d-day.jpg" alt="3D mapa Abú Zabí" width="49%"> <img src="assets/screenshots/map-3d-night.jpg" alt="3D mapa Las Vegas v noci" width="49%"></p>
+
+**Průběh závodu** – každá změna pozice, zastávka v boxech, kolize i safety car.
+
+<p align="center"><img src="assets/screenshots/analysis-race.png" alt="Graf průběhu závodu s událostmi" width="100%"></p>
 
 **Živý přehled** – každý modul se dá přesunout tažením za záhlaví.
 
